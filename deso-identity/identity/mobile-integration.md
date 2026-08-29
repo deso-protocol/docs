@@ -60,17 +60,17 @@ For simplicity, we list the response payload as a JSON object; however, you'll r
 
 ```javascript
 {
-    accessSignature: "30440220314ccf7a747922ddb6f8c26821c6f0dc65f0227e15014fb5e728f96abed841e2022033aace1f75eb35479d07273ff8bf1a959af75209743ced23939210f824d5321f",
-    derivedPublicKeyBase58Check: "tBCKUx3cYyUcPnXyqLYuAfpChQHzcbzvhLTF6Xujuu5CA8hKaHPwTo",
-    derivedSeedHex: "e4c515c30479d116757c56b4224022a5558af243946c075cff6ae2ec67fd3748",
+    accessSignature: "REPLACE_WITH_ACCESS_SIGNATURE",
+    derivedPublicKeyBase58Check: "REPLACE_WITH_DERIVED_PUBLIC_KEY",
+    derivedSeedHex: "REPLACE_WITH_DERIVED_SEED_HEX",
     expirationBlock: 12024,
-    derivedJwt: "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2MzM5Mjg0MjgsImV4cCI6MTYzNjUyMDQyOH0.dvbNwcOUz2bzEMC79nyxzIJGI_3NoMUw59VAI6qdLGNy6x5YC9u0MsFcrDhuL-i8Y66gIQXq0VzgeIzNThxisg",
-    jwt: "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2MzM5Mjg0MjgsImV4cCI6MTYzNjUyMDQyOH0.4zyR0kgXIeO6P94TuGWbxxr3fHUoIyJWv4GGMAxP6gfz6UMwSSej85ZJe_N5JYYcvk_vHWhnj0CcXfGQtNMQ8Q",
+    derivedJwt: "REPLACE_WITH_DERIVED_JWT",
+    jwt: "REPLACE_WITH_OWNER_JWT",
     network: "testnet",
     messagingKeyName: "default-key",
-    messagingKeySignature: "fakemessagingkeysignature",
-    messagingPublicKeyBase58Check: "tBC1YLh9Rjy3fLcW1bRDcQ4PXhGocuGnsNqVJx3CESCJknkZ7LJ6mV"
-    messagingPrivateKey: "fakemessagingprivatekey"
+    messagingKeySignature: "REPLACE_WITH_MESSAGING_KEY_SIGNATURE",
+    messagingPublicKeyBase58Check: "REPLACE_WITH_MESSAGING_PUBLIC_KEY",
+    messagingPrivateKey: "REPLACE_WITH_MESSAGING_PRIVATE_KEY",
     publicKeyBase58Check: "tBCKWiTPdkGAiSd2jTx58hRh1TAGVnpeDE78eYqsghEeVFpjkGYNLk",
     transactionSpendingLimitHex: "80d0dbc3f4020205f4b00709ff8705042100000000000000000000000000000000000000000000000000000000000000000000871121032357f6e57297839516ae3fd71e76ce47e43f881e8be86877f00ec456594b10c9017b21032357f6e57297839516ae3fd71e76ce47e43f881e8be86877f00ec456594b10c9029b2021032357f6e57297839516ae3fd71e76ce47e43f881e8be86877f00ec456594b10c903ee4700022001855d9ca9c54d797e53df0954204ae7d744c98fe853bc846f5663459ac9cb7b00010a2001855d9ca9c54d797e53df0954204ae7d744c98fe853bc846f5663459ac9cb7b0003f50300"
 }
